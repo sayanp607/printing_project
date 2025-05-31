@@ -1,0 +1,92 @@
+.matrix-container {
+  max-width: 100%;
+  overflow-x: auto;
+}
+.matrix-title{
+  color: black;
+  text-align: center;
+  margin-top: 0px;
+
+}
+.risk-matrix {
+  border-collapse: collapse;
+  width: 90%;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+/* .risk-matrix tr{
+  max-width: 80%;
+} */
+.risk-matrix th,
+.risk-matrix td {
+  border: 1px solid black;
+  padding: 8px;
+  vertical-align: middle;
+  font-weight: bold;
+  font-size: 13px;
+}
+.risk-matrix td:nth-child(4) {
+  min-width: 50px;
+}
+
+.risk-matrix th.rotate {
+  writing-mode: vertical-lr;
+  transform: rotate(180deg);
+  text-align: center;
+  font-weight: bold;
+}
+
+.green {
+  background-color: #00cc66;
+  color: black;
+}
+
+.yellow {
+  background-color: #ffff33;
+  color: black;
+}
+
+.orange {
+  background-color: #ffcc00;
+  color: black;
+}
+.lightgreen{
+  background-color: #79f556d4;
+  color: black;
+}
+.red {
+  background-color: #ff3333;
+  color: white;
+}
+
+.matrix-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.matrix-axis-container {
+  display: flex;
+  align-items: center;
+}
+
+.y-axis-label {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-weight: bold;
+  font-size: 16px;
+  color: #000;
+}
+
+.matrix-with-x-axis {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.x-axis-label {
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 16px;
+  color: #000;
+}

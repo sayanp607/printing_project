@@ -1,0 +1,63 @@
+.dashboard-container {
+  min-height: 100vh;
+  background: linear-gradient(to bottom right, #f7f5f5, #d5d4d4);
+  color: white;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard-title {
+  font-size: 30px;
+  margin-top: 0 !important;
+  font-weight: bold;
+  text-align: center;
+}
+.matrix-section,
+.dashboard-section {
+  width: 45%;
+}
+
+.main-layout {
+  display: flex;
+}
+
+.input-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Always 3 per row */
+  gap: 10px;
+  width: 100%; /* Take full width of the .dashboard-section */
+  max-width: 700px; /* Optional: limit how wide it stretches */
+  margin: 0 auto; /* Center it if it's narrower than parent */
+}
+
+.input-wrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-label {
+  margin-bottom: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #07bff1;
+}
+.all{
+  display: flex;
+}
+.styled-input {
+  background:linear-gradient( to bottom right, rgb(246, 93, 93),rgb(243, 243, 41));
+  color: #333;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 18px;
+  border: 2px solid transparent;
+  transition: border 0.3s ease;
+}
+
+.styled-input:focus {
+  outline: none;
+  border: 2px solid #00bfff;
+  box-shadow: 0 0 8px rgba(0, 191, 255, 0.5);
+}
+
+
