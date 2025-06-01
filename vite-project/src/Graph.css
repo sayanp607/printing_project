@@ -1,0 +1,17 @@
+.timeline{
+  margin-top: -260px;
+  margin-bottom: 20px;
+}
+
+
+@media (max-width: 767px) {
+  .recharts-responsive-container {
+    width: 100% !important;
+    height: 300px !important;
+  }
+  .timeline {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 20px;
+}
+}

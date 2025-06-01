@@ -4,7 +4,7 @@ import "./Table.css";
 const RiskMatrix = () => {
   return (
     <div className="matrix-wrapper">
-      <h1 className="matrix-title">Risk Matrix</h1>
+      <h3 className="matrix-title">Risk Matrix for time period from 01.01.2021 to 30.12.2021</h3>
 
       <div className="matrix-axis-container">
         <div className="y-axis-label">Likelihood Score →</div>

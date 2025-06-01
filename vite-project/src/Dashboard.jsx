@@ -11,9 +11,20 @@ const dataSets = [
     avgSpeed: 45,
     runtimeSeconds: 110 ,
     Breakdntime: 30,
-    breakdntype: "QC , P , Paper",
+    breakdntype: "QC , PC , Paper",
     breakdownunit: "A, A , E",
     breakdnno: 3,
+    oee:0.718254,
+    uf:0.19444,
+    cc:0.80555,
+    time:0.7857,
+    tpf:3.021,
+    mfp:6.3025,
+    cost:4.08,
+teep:0.13966,
+availability:0.7857143,
+Performance:0.9414141,
+quality:0.97103,
   }
 ];
 
@@ -65,7 +76,7 @@ const Dashboard = () => {
 
     <div className="dashboard-section">
       <h1 className="dashboard-title" style={{ color: "red" }}>
-        📊 Machine Dashboard
+        📊 Machine Dashboard on 30.12.2021:- Shift 1, Job 1
       </h1>
 
       <div className="input-grid">
@@ -91,9 +102,43 @@ const Dashboard = () => {
           label="🎰Total Breakdown Unit"
           value={currentData.breakdownunit}
         />
-        <InputField
+        <InputField 
           label="#️⃣Total Breakdown No:"
           value={currentData.breakdnno}
+        />
+      </div>
+      <div  className="input-grid">
+
+       <InputField label="Avaiablity" value={currentData.availability} />
+       <InputField label="Performance" value={currentData.Performance} />
+       <InputField label="Quality" value={currentData.quality} />
+      </div>
+      <div className="input-grid">
+        <InputField label="OEE" value={currentData.oee} />
+        <InputField label="UF" value={currentData.uf} />
+        <InputField
+          label="CC"
+          value={`${currentData.cc}`}
+        />
+        <InputField
+          label="TEEP"
+          value={`${currentData.teep}`}
+        />
+        <InputField
+          label="Productivity (in terms of time)"
+          value={`${currentData.time}`}
+        />
+        <InputField
+          label="TPF"
+          value={currentData.tpf}
+        />
+        <InputField
+          label="MFP"
+          value={currentData.mfp}
+        />
+        <InputField
+          label="Productivity (in terms of cost)"
+          value={currentData.cost}
         />
       </div>
     </div>

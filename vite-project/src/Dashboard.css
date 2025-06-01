@@ -5,9 +5,17 @@
   padding: 20px;
   font-family: Arial, sans-serif;
 }
+.graph-section {
+  width: 100%;
+  margin-top: 20px;
+}
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
 
 .dashboard-title {
-  font-size: 30px;
+  font-size: 25px;
   margin-top: 0 !important;
   font-weight: bold;
   text-align: center;
@@ -19,15 +27,58 @@
 
 .main-layout {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
 }
+
+/* Default (Desktop) layout */
+@media (max-width: 767px) {
+  /* Stack main layout children vertically */
+  .main-layout {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Make dashboard and matrix full width */
+  .dashboard-section,
+  .matrix-section {
+    width: 100% !important;
+    max-width: 600px; /* optional max width for better readability */
+    margin-bottom: 20px; /* spacing between sections */
+  }
+
+  /* Input grid: 1 input per row, full width */
+  .input-grid {
+    grid-template-columns: 1fr !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    gap: 10px !important;
+  }
+
+  /* Inputs full width and smaller */
+  .styled-input {
+    width: 90% !important;
+    font-size: 16px;
+    padding: 8px 10px;
+  }
+
+
+}
+
+
+/* .input-grid .styled-input {
+  width: 150px !important;
+} */
+
 
 .input-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr); /* Always 3 per row */
-  gap: 10px;
+  gap: 5px;
   width: 100%; /* Take full width of the .dashboard-section */
   max-width: 700px; /* Optional: limit how wide it stretches */
-  margin: 0 auto; /* Center it if it's narrower than parent */
+   margin: 0 auto 15px auto; 
 }
 
 .input-wrapper {
@@ -37,7 +88,7 @@
 
 .input-label {
   margin-bottom: 8px;
-  font-size: 15px;
+  font-size: 13px;
   font-weight: 600;
   color: #07bff1;
 }
